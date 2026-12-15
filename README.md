@@ -34,8 +34,6 @@ Formulario "trava" em VB.NET (Windows Forms), encontrado no acervo do Google Dri
 - `trava.Designer.vb`
 - `trava.resx`
 
-(Importacao do conteudo pendente: arquivos estavam apenas na nuvem no OneDrive no momento da organizacao.)
-
 ## Tecnologias
 
 | Tecnologia | Detalhe |
